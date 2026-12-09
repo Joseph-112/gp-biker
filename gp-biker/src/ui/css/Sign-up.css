@@ -1,0 +1,51 @@
+.signup-page {
+    @apply min-h-screen flex items-center justify-center bg-zinc-950 px-4 py-12 text-white;
+}
+
+.signup-card {
+    @apply w-full max-w-md bg-zinc-900 border border-zinc-800 rounded-2xl shadow-2xl p-8;
+}
+
+.signup-header {
+    @apply mb-6 text-center;
+}
+
+.signup-title {
+    @apply text-2xl font-bold tracking-tight text-white;
+}
+
+.signup-subtitle {
+    @apply mt-1 text-sm text-zinc-400;
+}
+
+.signup-form {
+    @apply space-y-4;
+}
+
+.signup-field {
+    @apply flex flex-col gap-1.5;
+}
+
+.signup-label {
+    @apply text-sm font-medium text-zinc-200;
+}
+
+.signup-input {
+    @apply w-full rounded-lg bg-zinc-800 border border-zinc-700 px-3.5 py-2.5 text-sm text-white placeholder-zinc-400 transition focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent;
+}
+
+.signup-button {
+    @apply w-full mt-2 rounded-lg bg-orange-500 hover:bg-orange-600 active:bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 focus:ring-offset-zinc-900 cursor-pointer;
+}
+
+.signup-success {
+    @apply mt-4 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300 text-center;
+}
+
+.signup-footer {
+    @apply mt-6 text-center text-sm text-zinc-400;
+}
+
+.signup-link {
+    @apply font-medium text-orange-500 hover:text-orange-400 transition-colors;
+}

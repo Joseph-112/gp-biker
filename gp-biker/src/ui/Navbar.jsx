@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link, NavLink } from 'react-router';
 import './css/Navbar.css'
 
 const Navbar = () => {
@@ -12,14 +13,6 @@ const Navbar = () => {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
-    const handleScrollToCollections = (e) => {
-        e.preventDefault();
-        const element = document.getElementById('colecciones');
-        if (element) {
-            element.scrollIntoView({ behavior: 'smooth' });
-        }
-    };
-
     const handleScrollToTop = (e) => {
         e.preventDefault();
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -28,12 +21,13 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${isScrolled ? 'scrolled' : 'transparent'}`}>
             <div className="navbar-container relative">
-                
+
                 {/* Desktop Menu */}
                 <ul className="navbar-menu">
-                    <li><a href="#" className="navbar-link" onClick={handleScrollToTop}>Registrarse</a></li>
-                    <li><a href="#colecciones" className="navbar-link" onClick={handleScrollToCollections}>Iniciar sesión</a></li>
-                    
+                    <li><a href="#" className="navbar-link" onClick={handleScrollToTop}>Inicio</a></li>
+                    <li><NavLink to="/sign-up" className="navbar-link">Registrarse</NavLink></li>
+                    <li><NavLink to="/login" className="navbar-link">Iniciar sesión</NavLink></li>
+                    <li><NavLink to="/info-motociceta" className="navbar-link">Info motociceta</NavLink></li>
                 </ul>
 
             </div>

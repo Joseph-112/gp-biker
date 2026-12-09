@@ -1,0 +1,109 @@
+.hero-page {
+    @apply w-full overflow-x-hidden;
+}
+
+/* Sección 1: Portada con video */
+.hero-cover {
+    @apply relative min-h-screen flex items-center justify-center overflow-hidden bg-zinc-950 px-6 py-24 text-center text-white;
+}
+
+.hero-video {
+    @apply absolute inset-0 h-full w-full object-cover;
+}
+
+.hero-overlay {
+    @apply absolute inset-0 bg-zinc-950/70;
+}
+
+.hero-cover-content {
+    @apply relative z-10 max-w-3xl mx-auto space-y-5;
+}
+
+.hero-cover-title {
+    @apply text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white;
+}
+
+.hero-cover-subtitle {
+    @apply text-lg sm:text-xl font-medium text-orange-400;
+}
+
+.hero-cover-description {
+    @apply text-base sm:text-lg text-zinc-200 max-w-2xl mx-auto leading-relaxed;
+}
+
+/* Secciones compartidas */
+.hero-section-container {
+    @apply max-w-6xl mx-auto px-6 py-20;
+}
+
+.hero-split-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 items-center gap-12;
+}
+
+.hero-media-wrapper {
+    @apply flex justify-center;
+}
+
+.hero-illustration {
+    @apply w-full max-w-md h-auto;
+}
+
+.hero-text-block {
+    @apply space-y-4;
+}
+
+.hero-centered-block {
+    @apply max-w-3xl mx-auto text-center space-y-4;
+}
+
+/* Sección 2: Imagen izquierda + registro 2 derecha */
+.hero-section-location {
+    @apply bg-zinc-100 text-zinc-900;
+}
+
+.hero-title-dark {
+    @apply text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900;
+}
+
+.hero-subtitle-accent {
+    @apply text-lg font-semibold text-orange-600;
+}
+
+.hero-description-dark {
+    @apply text-base sm:text-lg text-zinc-600 leading-relaxed;
+}
+
+/* Sección 3: Fondo oscuro centrado (registro 3) */
+.hero-section-routes {
+    @apply bg-zinc-950 text-white;
+}
+
+.hero-title-light {
+    @apply text-3xl sm:text-4xl font-bold tracking-tight text-white;
+}
+
+.hero-subtitle-light-accent {
+    @apply text-lg font-semibold text-orange-400;
+}
+
+.hero-description-light {
+    @apply text-base sm:text-lg text-zinc-300 leading-relaxed;
+}
+
+/* Sección 4: Fondo blanco dos columnas (registro 4 + imagen bikers) */
+.hero-section-community {
+    @apply bg-white text-zinc-900;
+}
+
+/* Sección 5: Fondo naranja centrado (registro 5) */
+.hero-section-events {
+    @apply bg-orange-500 text-white;
+}
+
+.hero-subtitle-on-orange {
+    @apply text-lg font-semibold text-zinc-950;
+}
+
+.hero-description-on-orange {
+    @apply text-base sm:text-lg text-orange-50 leading-relaxed;
+}

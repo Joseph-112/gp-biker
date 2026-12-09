@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Bienvenido a GP Biker",
+        "subtitle": "Tu compañero de confianza en el mundo de las motocicletas",
+        "description": "Utiliza nuestra variedad de servicios de localización, contacto con otros motociclistas y mucho más."
+    },
+    {
+        "id": 2,
+        "title": "Localización",
+        "subtitle": "Tu compañero de confianza en el mundo de las motocicletas",
+        "description": "Utiliza nuestros servicios de localización."
+    },
+    {
+        "id": 3,
+        "title": "Creación de rutas",
+        "subtitle": "Genera rutas personalizadas para tus viajes en motocicleta",
+        "description": "Crea rutas personalizadas para tus viajes en motocicleta y comparte tus experiencias con otros motociclistas."
+    },
+    {
+        "id": 4,
+        "title": "Conoce otros usuarios",
+        "subtitle": "Busca y conecta con otros motociclistas en tu área",
+        "description": "Reune a tus amigos e interactúa con otros usuarios de la comunidad de motociclistas."
+    },
+    {
+        "id": 5,
+        "title": "Eventos",
+        "subtitle": "Descubre y participa en eventos para motociclistas",
+        "description": "Únete a distintos eventos y conoce a otros entusiastas de las motocicletas."
+    }
+]

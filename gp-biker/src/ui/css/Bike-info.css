@@ -1,0 +1,71 @@
+.bike-page {
+    @apply min-h-screen flex items-center justify-center bg-zinc-950 px-4 py-12 text-white;
+}
+
+.bike-card {
+    @apply w-full max-w-lg bg-zinc-900 border border-zinc-800 rounded-2xl shadow-2xl p-8;
+}
+
+.bike-header {
+    @apply mb-6 text-center;
+}
+
+.bike-title {
+    @apply text-2xl font-bold tracking-tight text-white;
+}
+
+.bike-subtitle {
+    @apply mt-1 text-sm text-zinc-400;
+}
+
+.bike-form {
+    @apply space-y-4;
+}
+
+.bike-field {
+    @apply flex flex-col gap-1.5;
+}
+
+.bike-label {
+    @apply text-sm font-medium text-zinc-200;
+}
+
+.bike-input {
+    @apply w-full rounded-lg bg-zinc-800 border border-zinc-700 px-3.5 py-2.5 text-sm text-white placeholder-zinc-400 transition focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent;
+}
+
+.bike-select {
+    @apply w-full rounded-lg bg-zinc-800 border border-zinc-700 px-3.5 py-2.5 text-sm text-white transition focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent cursor-pointer;
+}
+
+.bike-file-input {
+    @apply w-full rounded-lg bg-zinc-800 border border-zinc-700 px-3 py-2 text-sm text-zinc-300 file:mr-4 file:rounded-md file:border-0 file:bg-orange-500 file:px-3 file:py-1.5 file:text-xs file:font-semibold file:text-white hover:file:bg-orange-600 file:cursor-pointer cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500;
+}
+
+.bike-preview-container {
+    @apply mt-2 overflow-hidden rounded-lg border border-zinc-700 bg-zinc-800/60 p-2;
+}
+
+.bike-preview-image {
+    @apply h-44 w-full rounded-md object-cover;
+}
+
+.bike-preview-name {
+    @apply mt-1.5 truncate text-xs text-zinc-400;
+}
+
+.bike-actions {
+    @apply flex flex-col sm:flex-row gap-3 pt-2;
+}
+
+.bike-button-save {
+    @apply flex-1 rounded-lg bg-orange-500 hover:bg-orange-600 active:bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 focus:ring-offset-zinc-900 cursor-pointer;
+}
+
+.bike-button-clear {
+    @apply flex-1 rounded-lg border border-zinc-700 bg-zinc-800 hover:bg-zinc-700 active:bg-zinc-600 px-4 py-2.5 text-sm font-semibold text-zinc-200 transition-colors focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:ring-offset-2 focus:ring-offset-zinc-900 cursor-pointer;
+}
+
+.bike-success {
+    @apply mt-4 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300 text-center;
+}
